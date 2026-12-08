@@ -1,23 +1,23 @@
-import { Header } from "@/components/marketing/header"
-import { Hero } from "@/components/marketing/hero"
-import { Features } from "@/components/marketing/features"
-import { Audiences } from "@/components/marketing/audiences"
-import { Testimonials } from "@/components/marketing/testimonials"
-import { CTA } from "@/components/marketing/cta"
-import { Footer } from "@/components/marketing/footer"
+import { ComingSoon } from "@/components/ComingSoon";
+import { Contact } from "@/components/Contact";
+import { FAQ } from "@/components/FAQ";
+import { Hero } from "@/components/Hero";
+import { HowItWorks } from "@/components/HowItWorks";
+import { JsonLd } from "@/components/JsonLd";
+import { Services } from "@/components/Services";
+import { Why } from "@/components/Why";
 
-export default function HomePage() {
+export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <Header />
-      <main className="flex-1">
-        <Hero />
-        <Features />
-        <Audiences />
-        <Testimonials />
-        <CTA />
-      </main>
-      <Footer />
-    </div>
-  )
+    <>
+      <JsonLd />
+      <Hero />
+      <HowItWorks />
+      <Services />
+      <ComingSoon />
+      <Why />
+      <FAQ />
+      <Contact />
+    </>
+  );
 }

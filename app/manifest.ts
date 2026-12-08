@@ -1,31 +1,14 @@
-import type { MetadataRoute } from "next"
+import type { MetadataRoute } from "next";
+import { site } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Gatekeeper.io",
-    short_name: "Gatekeeper",
-    description:
-      "Secure visitor and access management platform built for organizations that value accountability, stewardship, and compliance.",
+    name: site.name,
+    short_name: site.name,
+    description: site.description,
     start_url: "/",
     display: "standalone",
-    background_color: "#f8fafc",
-    theme_color: "#1565C0",
-    icons: [
-      {
-        src: "/icon-light-32x32.png",
-        sizes: "32x32",
-        type: "image/png",
-      },
-      {
-        src: "/apple-icon.png",
-        sizes: "180x180",
-        type: "image/png",
-      },
-      {
-        src: "/icon.png",
-        sizes: "any",
-        type: "image/png",
-      },
-    ],
-  }
+    background_color: "#05060d",
+    theme_color: "#05060d",
+  };
 }
