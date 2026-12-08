@@ -1,10 +1,26 @@
 import type { Metadata } from "next";
 import { mailto, site } from "@/lib/site";
 
+const privacyTitle = `Privacy | ${site.name}`;
+const privacyDescription = `How ${site.name} handles information on this marketing site.`;
+
 export const metadata: Metadata = {
   title: "Privacy",
-  description: `How ${site.name} handles information on this marketing site.`,
+  description: privacyDescription,
   alternates: { canonical: "/privacy" },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: site.name,
+    url: "/privacy",
+    title: privacyTitle,
+    description: privacyDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: privacyTitle,
+    description: privacyDescription,
+  },
 };
 
 export default function PrivacyPage() {

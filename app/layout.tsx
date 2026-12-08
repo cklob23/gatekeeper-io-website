@@ -59,9 +59,8 @@ export const metadata: Metadata = {
     title: `${site.name} | ${site.tagline}`,
     description: site.description,
   },
-  robots: {
-    index: true,
-    follow: true,
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
   },
   category: "technology",
 };
